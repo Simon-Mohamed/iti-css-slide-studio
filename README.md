@@ -3,7 +3,7 @@
 A slide deck for the ITI Menoufia **CSS course**, built as a web app. It shares the ITI identity (logo, red palette, Cairo / DM Sans / JetBrains Mono) but uses its own "Inspector" visual language: box-model colours, selector-style kickers, browser mockups and live previews.
 
 - **Canvas:** 1920×1080, scaled to fit any window
-- **Status:** Batch 1 complete (source PDF pages 1–92 → **111 frames**)
+- **Status:** Batches 1–2 complete (source PDF pages 1–184 → **258 frames**: Batch 1 = frames 1–111, Batch 2 = frames 112–258)
 - **Stack:** TanStack Start, React 19, Tailwind v4, Vite, Vitest
 
 ## Getting started
@@ -41,6 +41,8 @@ src/
     mocks.tsx             Original mock websites (Quill homepage, Dan's list, generic Hero)
     slides.tsx            Registry: SLIDES, FRAMES, TOTAL_FRAMES
     b1-*.tsx              Batch 1 slide files, one per topic group
+    b2-color.tsx, b2-sel-a..d.tsx   Batch 2 slide files (Color, Module 03 Selectors, Module 04 opener)
+    kit2.tsx, mocks2.tsx  Batch 2 additive components (RGB mixer, DOM tree, CodeX, SectionOpener2) and fictional-brand mocks
 scripts/
   overflow-scan.mjs       Playwright overflow / clipping scan
   export-pdf.mjs          Playwright PDF export
