@@ -10,6 +10,10 @@ import { BATCH2_SELECTORS_C } from "./b2-sel-c";
 import { BATCH2_SELECTORS_D } from "./b2-sel-d";
 export type { SlideDef } from "./kit";
 import type { SlideDef } from "./kit";
+import { BATCH3_BOX_A } from "./b3-box-a";
+import { BATCH3_BOX_B } from "./b3-box-b";
+import { BATCH3_BOX_C } from "./b3-box-c";
+import { BATCH3_BOX_D } from "./b3-box-d";
 
 /**
  * One file per topic group; each source PDF batch appends its files here.
@@ -27,6 +31,10 @@ export const SLIDES: SlideDef[] = [
   ...BATCH2_SELECTORS_B,
   ...BATCH2_SELECTORS_C,
   ...BATCH2_SELECTORS_D,
+  ...BATCH3_BOX_A,
+  ...BATCH3_BOX_B,
+  ...BATCH3_BOX_C,
+  ...BATCH3_BOX_D,
 ];
 
 /** One entry per page (build step) of the deck: `?slide=N` is the frame index. */
